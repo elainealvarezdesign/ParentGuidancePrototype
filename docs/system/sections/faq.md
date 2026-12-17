@@ -2,7 +2,7 @@
 
 `src/sections/FaqSection.tsx` · Figma: **FAQ** · Used on: Home
 
-Centered title and `AccordionItem` cards in two staggered columns (one column on mobile).
+Centered title and `AccordionItem` cards in two columns aligned at the top (one column on mobile).
 
 | Field | Type | Rules |
 |---|---|---|

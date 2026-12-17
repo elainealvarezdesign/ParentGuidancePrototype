@@ -3,7 +3,7 @@ import { AccordionItem } from "@/components/ui/Accordion";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/layout/Section";
 
-/* FaqSection (docs/system/sections/faq.md). Title and accordion items in two staggered columns
+/* FaqSection (docs/system/sections/faq.md). Title and accordion items in two columns aligned at the top
  * (one column on mobile). The first item can start open. 4–10 items. */
 
 export type FaqItem = {
@@ -29,9 +29,9 @@ export function FaqSection({ content }: { content: FaqContent }) {
           {content.title}
         </h2>
       </Reveal>
-      <div className="mx-auto flex max-w-pg-page flex-col gap-5 md:flex-row md:gap-8">
+      <div className="mx-auto flex max-w-pg-page flex-col gap-5 md:flex-row md:items-start md:gap-8">
         {columns.map((col, c) => (
-          <div key={c} className={`flex flex-1 flex-col gap-5 ${c === 1 ? "md:pt-8" : ""}`}>
+          <div key={c} className="flex flex-1 flex-col gap-5">
             {col.map((item, i) => (
               <Reveal key={item.question} delay={i * 0.06}>
                 <AccordionItem title={item.question} defaultOpen={item.defaultOpen}>
