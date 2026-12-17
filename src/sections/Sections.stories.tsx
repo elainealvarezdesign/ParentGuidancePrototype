@@ -1,5 +1,8 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { HomeHero } from "./HomeHero";
+import { ServiceCards } from "./ServiceCards";
+import { GuidedStart } from "./GuidedStart";
+import { TrustColumns } from "./TrustColumns";
 import { ResourceTiles } from "./ResourceTiles";
 import { FeatureRows } from "./FeatureRows";
 import { FaqSection } from "./FaqSection";
@@ -18,7 +21,17 @@ import { TrustStrip } from "./TrustStrip";
 import { ResourceLibrary } from "./ResourceLibrary";
 import { SiteSearch } from "./SiteSearch";
 import { CrisisNotice } from "@/components/ui/Notice";
-import { homeFaq, homeHero, homeNewsletter, homePartners, homeResources, homeWhy } from "@/content/home";
+import {
+  homeFaq,
+  homeHero,
+  homeNewsletter,
+  homePartners,
+  homeResources,
+  homeServices,
+  homeStart,
+  homeTrust,
+  homeWhy,
+} from "@/content/home";
 import { askCta, askHero } from "@/content/askATherapist";
 import { coursesCta, coursesHero } from "@/content/courses";
 import { coachingBenefits, coachingHero, coachingSteps, coachingTestimonials } from "@/content/parentCoaching";
@@ -47,6 +60,9 @@ function section<C>(Component: React.ComponentType<{ content: C }>, content: C, 
 
 // Sections that clear the fixed navbar get 56px on top; the preview has no navbar, so that space shows.
 export const HomeHeroStory = section(HomeHero, homeHero, "HomeHero");
+export const ServiceCardsStory = section(ServiceCards, homeServices, "ServiceCards");
+export const GuidedStartStory = section(GuidedStart, homeStart, "GuidedStart");
+export const TrustColumnsStory = section(TrustColumns, homeTrust, "TrustColumns");
 export const ResourceTilesStory = section(ResourceTiles, homeResources, "ResourceTiles");
 export const FeatureRowsStory = section(FeatureRows, homeWhy, "FeatureRows");
 export const Faq = section(FaqSection, homeFaq, "FaqSection");

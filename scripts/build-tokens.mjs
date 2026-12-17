@@ -29,6 +29,8 @@ for (const [group, roles] of entries(t.role)) {
   }
 }
 root_.push(`  --pg-font: ${t.font.family.$value};`);
+root_.push(`  --pg-font-script: ${t.font.script.$value};`);
+theme.push(`  --font-pg-script: var(--pg-font-script);`);
 for (const [k, v] of entries(t.shadow)) {
   root_.push(`  --pg-shadow-${k}: ${v.$value};`);
   theme.push(`  --shadow-pg-${k}: var(--pg-shadow-${k});`);

@@ -57,7 +57,10 @@ const theme = {
       defaultFontSizes: false,
       customFontSize: false,
       fluid: true,
-      fontFamilies: [{ slug: "poppins", name: "Poppins", fontFamily: t.font.family.$value }],
+      fontFamilies: [
+        { slug: "poppins", name: "Poppins", fontFamily: t.font.family.$value },
+        { slug: "allura", name: "Allura", fontFamily: t.font.script.$value },
+      ],
       fontSizes: entries(t.text).map(([slug, s]) => ({
         slug,
         name: title(slug),
@@ -139,6 +142,7 @@ const vars = [
     ),
   ),
   `  --pg-font: ${t.font.family.$value};`,
+  `  --pg-font-script: ${t.font.script.$value};`,
   ...entries(t.radius).map(([k, v]) => `  --pg-radius-${k}: ${v.$value};`),
   ...entries(t.shadow).map(([k, v]) => `  --pg-shadow-${k}: ${v.$value};`),
   ...entries(t.container).map(([k, v]) => `  --pg-container-${k}: ${v.$value};`),

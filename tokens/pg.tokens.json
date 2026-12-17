@@ -5,9 +5,18 @@
     "navy": { "$value": "#1c3243", "$description": "Primary text, headings, dark surfaces (footer, banners)." },
     "navy-hover": { "$value": "#284054", "$description": "Hover state of navy surfaces." },
     "slate": { "$value": "#435766", "$description": "Body text and secondary text." },
-    "teal": { "$value": "#59797d", "$description": "Brand fills: primary button, active chips, icons. Text only at 18px+ or bold 14px+ (4.71:1 on white, 4.32:1 on cream)." },
-    "teal-dark": { "$value": "#406064", "$description": "Small brand-colored text, links, hover of teal, focus ring (6.83:1 on white)." },
-    "sage": { "$value": "#90b3b6", "$description": "Decorative fills and text on navy only. Never text on light backgrounds; never white text on sage (2.26:1)." },
+    "teal": {
+      "$value": "#59797d",
+      "$description": "Brand fills: primary button, active chips, icons. Text only at 18px+ or bold 14px+ (4.71:1 on white, 4.32:1 on cream)."
+    },
+    "teal-dark": {
+      "$value": "#406064",
+      "$description": "Small brand-colored text, links, hover of teal, focus ring (6.83:1 on white)."
+    },
+    "sage": {
+      "$value": "#90b3b6",
+      "$description": "Decorative fills and text on navy only. Never text on light backgrounds; never white text on sage (2.26:1)."
+    },
     "peach": { "$value": "#e8a497", "$description": "Decorative accent shape used by Home V2 only. Never text." },
     "mist": { "$value": "#acbcbe", "$description": "Decorative only, never text." },
     "amber": { "$value": "#c8893a", "$description": "Lesson accent; decorative fill only, never text." },
@@ -29,56 +38,180 @@
     "$description": "Color roles: what a color is FOR. Each role aliases a palette color and matches a Figma variable in 'Semantic: Color Roles' (checked by pnpm check:tokens). Use roles when the intent matters: bg-role-bg-page, text-role-fg-primary, border-role-border-default, ring-role-focus-ring.",
     "bg": {
       "$type": "color",
-      "page": { "$value": "{color.cream}", "$description": "Default page background.", "$extensions": { "figma": "Semantic: Color Roles/Background/Page" } },
-      "surface": { "$value": "{color.white}", "$description": "Cards, dialogs, form panels.", "$extensions": { "figma": "Semantic: Color Roles/Background/Surface" } },
-      "chip": { "$value": "{color.cream-dark}", "$description": "Chips and inputs on the page background.", "$extensions": { "figma": "Semantic: Color Roles/Background/Chip" } },
-      "tint": { "$value": "{color.tint}", "$description": "Badges, selected states, soft sections.", "$extensions": { "figma": "Semantic: Color Roles/Background/Tint" } },
-      "tint-soft": { "$value": "{color.tint-soft}", "$description": "Alternate section background.", "$extensions": { "figma": "Semantic: Color Roles/Background/Tint Soft" } },
-      "inverse": { "$value": "{color.navy}", "$description": "Dark surfaces: navbar, banners, footer blocks.", "$extensions": { "figma": "Semantic: Color Roles/Background/Inverse" } },
-      "inverse-hover": { "$value": "{color.navy-hover}", "$description": "Hover of inverse surfaces.", "$extensions": { "figma": "Semantic: Color Roles/Background/Inverse Hover" } },
-      "brand": { "$value": "{color.teal}", "$description": "Primary button, active chip.", "$extensions": { "figma": "Semantic: Color Roles/Background/Brand" } },
-      "brand-hover": { "$value": "{color.teal-dark}", "$description": "Hover of brand fills.", "$extensions": { "figma": "Semantic: Color Roles/Background/Brand Hover" } },
-      "brand-light": { "$value": "{color.sage}", "$description": "Decorative brand fill. Never put white text on it.", "$extensions": { "figma": "Semantic: Color Roles/Background/Brand Light" } },
-      "positive-subtle": { "$value": "{color.success-soft}", "$description": "Success notice and badge.", "$extensions": { "figma": "Semantic: Color Roles/Background/Positive Subtle" } },
-      "warning-subtle": { "$value": "{color.warning-soft}", "$description": "Warning notice and badge.", "$extensions": { "figma": "Semantic: Color Roles/Background/Warning Subtle" } },
-      "negative-subtle": { "$value": "{color.error-soft}", "$description": "Error notice and badge.", "$extensions": { "figma": "Semantic: Color Roles/Background/Negative Subtle" } }
+      "page": {
+        "$value": "{color.cream}",
+        "$description": "Default page background.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Page" }
+      },
+      "surface": {
+        "$value": "{color.white}",
+        "$description": "Cards, dialogs, form panels.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Surface" }
+      },
+      "chip": {
+        "$value": "{color.cream-dark}",
+        "$description": "Chips and inputs on the page background.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Chip" }
+      },
+      "tint": {
+        "$value": "{color.tint}",
+        "$description": "Badges, selected states, soft sections.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Tint" }
+      },
+      "tint-soft": {
+        "$value": "{color.tint-soft}",
+        "$description": "Alternate section background.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Tint Soft" }
+      },
+      "inverse": {
+        "$value": "{color.navy}",
+        "$description": "Dark surfaces: navbar, banners, footer blocks.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Inverse" }
+      },
+      "inverse-hover": {
+        "$value": "{color.navy-hover}",
+        "$description": "Hover of inverse surfaces.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Inverse Hover" }
+      },
+      "brand": {
+        "$value": "{color.teal}",
+        "$description": "Primary button, active chip.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Brand" }
+      },
+      "brand-hover": {
+        "$value": "{color.teal-dark}",
+        "$description": "Hover of brand fills.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Brand Hover" }
+      },
+      "brand-light": {
+        "$value": "{color.sage}",
+        "$description": "Decorative brand fill. Never put white text on it.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Brand Light" }
+      },
+      "positive-subtle": {
+        "$value": "{color.success-soft}",
+        "$description": "Success notice and badge.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Positive Subtle" }
+      },
+      "warning-subtle": {
+        "$value": "{color.warning-soft}",
+        "$description": "Warning notice and badge.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Warning Subtle" }
+      },
+      "negative-subtle": {
+        "$value": "{color.error-soft}",
+        "$description": "Error notice and badge.",
+        "$extensions": { "figma": "Semantic: Color Roles/Background/Negative Subtle" }
+      }
     },
     "fg": {
       "$type": "color",
-      "primary": { "$value": "{color.navy}", "$description": "Headings and primary text.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Primary" } },
-      "secondary": { "$value": "{color.slate}", "$description": "Body and secondary text.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Secondary" } },
-      "brand": { "$value": "{color.teal-dark}", "$description": "Links and small brand-colored text.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Brand" } },
-      "inverse": { "$value": "{color.white}", "$description": "Text on inverse and brand backgrounds.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Inverse" } },
-      "icon": { "$value": "{color.slate}", "$description": "Default icon color.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Icon" } },
-      "positive": { "$value": "{color.success}", "$description": "Success text and icons.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Positive" } },
-      "warning": { "$value": "{color.warning}", "$description": "Warning text and icons.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Warning" } },
-      "negative": { "$value": "{color.error}", "$description": "Error text and field errors.", "$extensions": { "figma": "Semantic: Color Roles/Foreground/Negative" } }
+      "primary": {
+        "$value": "{color.navy}",
+        "$description": "Headings and primary text.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Primary" }
+      },
+      "secondary": {
+        "$value": "{color.slate}",
+        "$description": "Body and secondary text.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Secondary" }
+      },
+      "brand": {
+        "$value": "{color.teal-dark}",
+        "$description": "Links and small brand-colored text.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Brand" }
+      },
+      "inverse": {
+        "$value": "{color.white}",
+        "$description": "Text on inverse and brand backgrounds.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Inverse" }
+      },
+      "icon": {
+        "$value": "{color.slate}",
+        "$description": "Default icon color.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Icon" }
+      },
+      "positive": {
+        "$value": "{color.success}",
+        "$description": "Success text and icons.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Positive" }
+      },
+      "warning": {
+        "$value": "{color.warning}",
+        "$description": "Warning text and icons.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Warning" }
+      },
+      "negative": {
+        "$value": "{color.error}",
+        "$description": "Error text and field errors.",
+        "$extensions": { "figma": "Semantic: Color Roles/Foreground/Negative" }
+      }
     },
     "border": {
       "$type": "color",
-      "default": { "$value": "{color.line}", "$description": "Card and input borders.", "$extensions": { "figma": "Semantic: Color Roles/Border/Default" } },
-      "divider": { "$value": "{color.line}", "$description": "Dividers.", "$extensions": { "figma": "Semantic: Color Roles/Border/Divider" } },
-      "brand": { "$value": "{color.teal}", "$description": "Secondary button, selected outline.", "$extensions": { "figma": "Semantic: Color Roles/Border/Brand" } }
+      "default": {
+        "$value": "{color.line}",
+        "$description": "Card and input borders.",
+        "$extensions": { "figma": "Semantic: Color Roles/Border/Default" }
+      },
+      "divider": {
+        "$value": "{color.line}",
+        "$description": "Dividers.",
+        "$extensions": { "figma": "Semantic: Color Roles/Border/Divider" }
+      },
+      "brand": {
+        "$value": "{color.teal}",
+        "$description": "Secondary button, selected outline.",
+        "$extensions": { "figma": "Semantic: Color Roles/Border/Brand" }
+      }
     },
     "focus": {
       "$type": "color",
-      "ring": { "$value": "{color.teal-dark}", "$description": "Keyboard focus ring.", "$extensions": { "figma": "Semantic: Color Roles/Focus/Ring" } }
+      "ring": {
+        "$value": "{color.teal-dark}",
+        "$description": "Keyboard focus ring.",
+        "$extensions": { "figma": "Semantic: Color Roles/Focus/Ring" }
+      }
     }
   },
   "font": {
-    "family": { "$type": "fontFamily", "$value": "'Poppins', system-ui, sans-serif" }
+    "family": { "$type": "fontFamily", "$value": "'Poppins', system-ui, sans-serif" },
+    "script": {
+      "$type": "fontFamily",
+      "$value": "'Allura', cursive",
+      "$description": "Script accent: one highlighted word in the home hero title only (Tailwind font-pg-script)."
+    }
   },
   "text": {
     "$description": "Semantic type scale. Each style is a utility class `text-pg-<name>` that sets size, line height and weight; `md` values apply from 768px.",
-    "display": { "size": 38, "lineHeight": 44, "weight": 700, "md": { "size": 50, "lineHeight": 58 }, "$description": "Home hero title only." },
-    "h1": { "size": 28, "lineHeight": 32, "weight": 700, "md": { "size": 40, "lineHeight": 46 }, "$description": "Page title (one per page)." },
+    "display": {
+      "size": 38,
+      "lineHeight": 44,
+      "weight": 700,
+      "md": { "size": 50, "lineHeight": 58 },
+      "$description": "Home hero title only."
+    },
+    "h1": {
+      "size": 28,
+      "lineHeight": 32,
+      "weight": 700,
+      "md": { "size": 40, "lineHeight": 46 },
+      "$description": "Page title (one per page)."
+    },
     "h2": { "size": 24, "lineHeight": 32, "weight": 700, "$description": "Section title." },
     "h3": { "size": 20, "lineHeight": 28, "weight": 600, "$description": "Card and sub-section title." },
     "h4": { "size": 16, "lineHeight": 24, "weight": 700, "$description": "Small heading, list item title." },
     "body-lg": { "size": 16, "lineHeight": 24, "weight": 400, "$description": "Intro paragraphs and long-form text." },
     "body": { "size": 14, "lineHeight": 20, "weight": 400, "$description": "Default UI text." },
     "small": { "size": 12, "lineHeight": 16, "weight": 400, "$description": "Meta text, captions, helper text." },
-    "eyebrow": { "size": 11, "lineHeight": 16, "weight": 600, "tracking": "0.15em", "uppercase": true, "$description": "Uppercase label above a title." }
+    "eyebrow": {
+      "size": 11,
+      "lineHeight": 16,
+      "weight": 600,
+      "tracking": "0.15em",
+      "uppercase": true,
+      "$description": "Uppercase label above a title."
+    }
   },
   "tracking": {
     "$type": "dimension",
@@ -114,8 +247,16 @@
     "reading": { "$value": "680px", "$description": "Long-form text (Figma: Reading Max Width)." }
   },
   "motion": {
-    "ease-out": { "$type": "cubicBezier", "$value": [0.25, 0.46, 0.45, 0.94], "$description": "Brand curve for entrances and hovers." },
-    "ease-in-out": { "$type": "cubicBezier", "$value": [0.65, 0, 0.35, 1], "$description": "Open and close (accordions, dialogs)." },
+    "ease-out": {
+      "$type": "cubicBezier",
+      "$value": [0.25, 0.46, 0.45, 0.94],
+      "$description": "Brand curve for entrances and hovers."
+    },
+    "ease-in-out": {
+      "$type": "cubicBezier",
+      "$value": [0.65, 0, 0.35, 1],
+      "$description": "Open and close (accordions, dialogs)."
+    },
     "dur-micro": { "$type": "duration", "$value": "150ms" },
     "dur-fast": { "$type": "duration", "$value": "220ms" },
     "dur-base": { "$type": "duration", "$value": "350ms" },

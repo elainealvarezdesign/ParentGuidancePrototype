@@ -130,6 +130,11 @@
           "slug": "poppins",
           "name": "Poppins",
           "fontFamily": "'Poppins', system-ui, sans-serif"
+        },
+        {
+          "slug": "allura",
+          "name": "Allura",
+          "fontFamily": "'Allura', cursive"
         }
       ],
       "fontSizes": [
