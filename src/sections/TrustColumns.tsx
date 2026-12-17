@@ -5,8 +5,8 @@ import { Heart, ShieldCheck, Users } from "@/components/ui/icons";
 import { Container, Section } from "@/components/layout/Section";
 
 /* TrustColumns (docs/system/sections/trust-columns.md). Why people can trust the site, with icons and text
- * only (no photos): centered heading, then three open columns, each an icon in a tint circle, a title, one
- * sentence and a short uppercase note. Thin dividers between columns from 768px. Exactly three items. */
+ * only (no photos): centered heading, then three open columns, each a white icon in a solid teal-dark
+ * circle, a title, one sentence and a short uppercase note. Thin dividers between columns from 768px. Exactly three items. */
 
 export const trustColumnIcons = { people: Users, shield: ShieldCheck, heart: Heart };
 
@@ -42,8 +42,8 @@ export function TrustColumns({ content }: { content: TrustColumnsContent }) {
             return (
               <li key={itemTitle} className="md:px-8">
                 <Reveal delay={i * 0.08} className="flex flex-col items-center gap-3 text-center">
-                  <span className="grid size-16 place-items-center rounded-full bg-pg-tint text-pg-teal-dark">
-                    <Icon size={30} aria-hidden="true" />
+                  <span className="grid size-18 place-items-center rounded-full bg-pg-teal-dark text-white shadow-pg-card">
+                    <Icon size={34} aria-hidden="true" />
                   </span>
                   <h3 className="mt-2 text-pg-h3 text-pg-navy">{itemTitle}</h3>
                   <p className="max-w-xs text-pg-body-lg text-pg-slate">{body}</p>

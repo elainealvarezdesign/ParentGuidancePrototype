@@ -3,7 +3,7 @@
 `src/sections/TrustColumns.tsx` · Used on: Home
 
 Why people can trust Parent Guidance, with icons and text only (no photos). Cream band: a centered
-`SectionHeading`, then three open columns (`<ul>`), each an icon in a 64px tint circle, a title, one sentence
+`SectionHeading`, then three open columns (`<ul>`), each a white icon in a 72px solid teal-dark circle (`shadow-pg-card`), a title, one sentence
 and a short uppercase note (`text-pg-eyebrow`, teal-dark). Thin `pg-line` dividers between the columns from
 768px; one column below that.
 
