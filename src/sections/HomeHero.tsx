@@ -23,7 +23,8 @@ export type HomeHeroContent = {
   search: { label: string; placeholder: string; buttonLabel: string };
   /** 3–5 one- or two-word topics; each links to the search page. */
   popular?: { label: string; topics: string[] };
-  /** Landscape photo; people on the right half of the frame (the brush covers the left edge). */
+  /** Portrait or square photo with the faces in the upper half; shown mirrored, so keep people away from
+   * the original's right edge (it becomes the left edge, under the brush). */
   image: Media;
 };
 
@@ -205,8 +206,12 @@ export function HomeHero({ content, onSearch }: { content: HomeHeroContent; onSe
       </Container>
 
       <div className="relative -mt-6 lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:w-1/2">
-        <div className="aspect-4/3 overflow-hidden [mask-image:linear-gradient(to_bottom,transparent_0%,black_38%)] sm:aspect-video lg:absolute lg:inset-0 lg:aspect-auto lg:[mask-image:none] lg:[clip-path:url(#home-hero-brush)]">
-          <img src={image.src} alt={image.alt} className="h-full w-full -scale-x-100 object-cover object-[50%_62%]" />
+        <div className="aspect-square overflow-hidden [mask-image:linear-gradient(to_bottom,transparent_0%,black_38%)] sm:aspect-video lg:absolute lg:inset-0 lg:aspect-auto lg:[mask-image:none] lg:[clip-path:url(#home-hero-brush)]">
+          <img
+            src={image.src}
+            alt={image.alt}
+            className="h-full w-full -scale-x-100 object-cover object-[50%_0%] sm:object-[50%_25%] lg:object-[50%_30%]"
+          />
         </div>
         <BrushStroke />
       </div>

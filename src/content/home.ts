@@ -1,5 +1,5 @@
 import type { Cta, Media, Title } from "./types";
-import imgHero from "@/imports/ParentCoaching-1/38518ee84636136dc3ed60b783115620c287b3ee.png";
+import imgHero from "@/imports/CreateLivePrototypeWithTransitions/5adf607043d952ed1bbbfdfe5254ee778ed8a6e8.png";
 import imgStart from "@/imports/mhs/grandmother-grandchildren.jpg";
 import imgSeries from "@/imports/HomePagePgV2/b75247b5542e76cdf5c675041b7a6e465e33ef23.png";
 import imgCoaching from "@/imports/HomePagePgV2/debf8187f5722e2bc3e9c2869fc7308cfe71f1fc.png";
@@ -42,7 +42,7 @@ export const homeHero: HomeHeroContent = {
     buttonLabel: "Search",
   },
   popular: { label: "Popular:", topics: ["Anxiety", "Sleep", "Screen time", "School stress"] },
-  image: { src: imgHero, alt: "A father hugging his laughing daughter outdoors" },
+  image: { src: imgHero, alt: "A mother and her daughter smiling at each other on the sofa" },
 };
 
 export const homeServices: ServiceCardsContent = {
