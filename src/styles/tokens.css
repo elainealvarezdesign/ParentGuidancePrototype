@@ -53,6 +53,7 @@
   --pg-role-border-brand: var(--pg-teal);
   --pg-role-focus-ring: var(--pg-teal-dark);
   --pg-font: 'Poppins', system-ui, sans-serif;
+  --pg-font-script: 'Allura', cursive;
   --pg-shadow-card: 0 8px 24px rgba(28, 50, 67, 0.06);
   --pg-shadow-card-hover: 0 8px 24px rgba(28, 50, 67, 0.14);
   --pg-shadow-overlay: 0 24px 60px rgba(28, 50, 67, 0.28);
@@ -133,6 +134,7 @@
   --color-role-border-divider: var(--pg-role-border-divider);
   --color-role-border-brand: var(--pg-role-border-brand);
   --color-role-focus-ring: var(--pg-role-focus-ring);
+  --font-pg-script: var(--pg-font-script);
   --shadow-pg-card: var(--pg-shadow-card);
   --shadow-pg-card-hover: var(--pg-shadow-card-hover);
   --shadow-pg-overlay: var(--pg-shadow-overlay);

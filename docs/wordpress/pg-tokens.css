@@ -53,6 +53,7 @@
   --pg-role-border-brand: var(--pg-teal);
   --pg-role-focus-ring: var(--pg-teal-dark);
   --pg-font: 'Poppins', system-ui, sans-serif;
+  --pg-font-script: 'Allura', cursive;
   --pg-radius-sm: 4px;
   --pg-radius-md: 8px;
   --pg-radius-lg: 12px;
